@@ -405,3 +405,7 @@ Where:
 ### A: AI models ~=10 billion(10B) parameters and below. For comparison, OpenAI's GPT4o contains approximately 200B parameters.
 
 </details>
+
+## License
+
+This repository is licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) for the full text. Vendored third-party components in this repository remain under their own licences, as noted in their respective directories.
